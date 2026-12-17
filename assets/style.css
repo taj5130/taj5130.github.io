@@ -140,10 +140,15 @@ a.app-card:hover { transform: translateY(-3px); }
 .app-hero .display { font-size: clamp(40px, 6vw, 60px); }
 .app-hero .lede { margin: 16px 0 28px; }
 .app-hero .phone { justify-self: center; width: min(320px, 80%); border-radius: 44px; border: 10px solid var(--ink); box-shadow: var(--shadow); }
-.gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 24px 24px; margin: 0 -24px; scrollbar-width: thin; }
+.gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 24px; padding: 8px 24px 24px; margin: 0 -24px; scrollbar-width: thin; }
 .gallery figure { margin: 0; flex: none; width: 260px; scroll-snap-align: start; }
 .gallery img { border-radius: 30px; border: 1px solid var(--line); box-shadow: var(--shadow); }
 .gallery figcaption { margin-top: 12px; font-size: 15px; color: var(--mut); }
+.demos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.demos figure { margin: 0; }
+.demos video { display: block; width: 100%; aspect-ratio: 720 / 1564; object-fit: cover; border-radius: 30px; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--pane); }
+.demos figcaption { margin-top: 14px; color: var(--mut); font-size: 16px; }
+.demos figcaption strong { color: var(--ink); }
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .feature { padding: 24px; border-radius: var(--radius); background: var(--pane); }
 .feature p { margin: 8px 0 0; color: var(--mut); font-size: 16px; }
@@ -172,6 +177,8 @@ footer a:hover { color: var(--ink); }
   .top nav { gap: 16px; }
   .top nav .hide-sm { display: none; }
   .gallery figure { width: 220px; }
+  .demos { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 24px; padding: 8px 24px 24px; margin: 0 -24px; }
+  .demos figure { flex: none; width: 240px; scroll-snap-align: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {

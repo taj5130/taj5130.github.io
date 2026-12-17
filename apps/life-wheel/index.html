@@ -54,6 +54,16 @@
   </dl>
 
   <section>
+    <p class="eyebrow">See it in action</p>
+    <h2 style="margin-bottom:28px">A minute a week</h2>
+    <div class="demos">
+      <figure><video src="../../assets/apps/life-wheel/demo-wheel.mp4" poster="../../assets/apps/life-wheel/demo-wheel.jpg" autoplay muted loop playsinline aria-label="Tapping Health and body opens its own wheel, then Sleep; switching length to priority redraws the wheel"></video><figcaption><strong>Explore the wheel.</strong> Tap into any area, as deep as you like, and show length by score or by priority.</figcaption></figure>
+      <figure><video src="../../assets/apps/life-wheel/demo-check-in.mp4" poster="../../assets/apps/life-wheel/demo-check-in.jpg" autoplay muted loop playsinline aria-label="A check-in: dragging sliders for sleep, then moving to Work and career"></video><figcaption><strong>Check in.</strong> One slider per area, starting where you left off, with what a 10 looks like underneath.</figcaption></figure>
+      <figure><video src="../../assets/apps/life-wheel/demo-focus.mp4" poster="../../assets/apps/life-wheel/demo-focus.jpg" autoplay muted loop playsinline aria-label="Marking a task done in Where to focus, adding a new task, then ticking off a project step"></video><figcaption><strong>Get on with it.</strong> Tick off next steps, add one in seconds, and break big goals into steps.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
     <p class="eyebrow">A look inside</p>
     <h2 style="margin-bottom:28px">One clear next step</h2>
     <div class="gallery">
@@ -69,12 +79,15 @@
 
   <section style="padding-top:24px">
     <div class="features">
-      <div class="feature"><h3>Areas inside areas</h3><p>Split Health into sleep, movement and food. A parent's score comes from its parts, weighted by how much each matters.</p></div>
+      <div class="feature"><h3>Where to focus</h3><p>Everything ranked by how much it matters and how far it has to go, with a one-line "Next" at the top. Tap a row to see why.</p></div>
+      <div class="feature"><h3>Areas inside areas</h3><p>Split Health into sleep, movement and food, and those into smaller parts. A parent's score comes from its parts, weighted by how much each matters.</p></div>
+      <div class="feature"><h3>Quick check-ins</h3><p>A slider for each area, starting from last time, with notes. Do all of it, scores only, or just the areas that need you.</p></div>
+      <div class="feature"><h3>Next steps and projects</h3><p>Short, medium or long term, each with its own importance and due date. Break a big goal into steps and tick them off.</p></div>
       <div class="feature"><h3>Things that fade</h3><p>Dusting, watering the plants, practising guitar: tap Did it and they're back at 10, then fade once they're overdue.</p></div>
-      <div class="feature"><h3>Widgets</h3><p>Your wheel and where to focus on the Home Screen and Lock Screen.</p></div>
-      <div class="feature"><h3>Private by design</h3><p>No account and no server. Automatic daily backups, and export to a file any time.</p></div>
       <div class="feature"><h3>Reminders</h3><p>A nudge before something's due, on the day, or after, at a time you choose.</p></div>
-      <div class="feature"><h3>Open source</h3><p>The iPhone, Android and web versions share one set of scoring rules, all on GitHub.</p></div>
+      <div class="feature"><h3>Trends and history</h3><p>See how each area and its importance change, and look back at any past check-in and its notes.</p></div>
+      <div class="feature"><h3>Widgets and your colours</h3><p>Your wheel and where to focus on the Home Screen and Lock Screen, in colours you pick. Dark mode too.</p></div>
+      <div class="feature"><h3>Private by design</h3><p>No account, no server, no tracking. Automatic daily backups on your iPhone, and export to a file any time.</p></div>
     </div>
   </section>
 
@@ -114,5 +127,11 @@
   </div>
 </footer>
 
+<script>
+  // With Reduce Motion on, the clips start paused and get play controls.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.demos video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  }
+</script>
 </body>
 </html>
